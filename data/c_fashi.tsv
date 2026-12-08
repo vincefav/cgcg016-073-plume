@@ -1,0 +1,74 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-08T20:59:16 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-08T20:59:16	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/other/SCPMA/67.19511/table2&-c=202.19437-02.03804&-c.rm=10&-out.all	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+#INFO	-c=202.194370-02.038040,rm=10.	
+#Constraint -out.all
+
+#RESOURCE=yCat_1073006701
+#Name: J/other/SCPMA/67.19511
+#Title: The FAST all sky H I survey (FASHI) (Zhang+, 2024)
+#INFO	ivoid=ivo://cds.vizier/j/other/scpma/67.19511	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/other/scpma/67.19511	    IVOID of underlying data collection
+#INFO	creator=Zhang C.-P.	    First author or institution
+#INFO	cites=bibcode:2024SCPMA..6719511Z	    Article or Data origin sources
+#INFO	journal=SCPM	    Journal name
+#INFO	original_date=2024	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/other/SCPMA/67.19511	    Dataset landing page
+#INFO	publication_date=2025-01-09	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_other_SCPMA_67_19511_table2:
+#Name: J/other/SCPMA/67.19511/table2
+#Title: FASHI extragalactic HI source catalog
+#Column	_r	(F6.3)	Distance from center (202.1944-02.0380)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	OID	(A1)	indicates ALFALFA cross-matching, and/or SGA and/or SDSS DR7 optical counterparts	[ucd=meta.ref.url]
+#Column	FASHI	(I11)	Unique index number for each FASHI extragalactic source	[ucd=meta.id;meta.main]
+#Column	Name	(A19)	Name (JHHMMSS.ss+DDMMSS.s)	[ucd=meta.id]
+#Column	RAJ2000	(F8.4)	Right ascension (J2000) of FASHI source centroid	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F8.4)	Declination (J2000) of FASHI source centroid	[ucd=pos.eq.dec;meta.main]
+#Column	ePos	(F7.4)	Positional error	[ucd=stat.error;pos]
+#Column	cz	(F8.2)	Heliocentric velocity	[ucd=spect.dopplerVeloc;pos.heliocentric]
+#Column	e_cz	(F5.2)	Heliocentric velocity error	[ucd=stat.error]
+#Column	b_cz	(F8.2)	Lower value of heliocentric velocity interval	[ucd=spect.dopplerVeloc;stat.min]
+#Column	B_cz	(F8.2)	Upper value of heliocentric velocity interval	[ucd=spect.dopplerVeloc;stat.max]
+#Column	vradio	(F8.2)	Radio-defined velocity	[ucd=spect.dopplerVeloc]
+#Column	e_vradio	(F5.2)	Radio-defined velocity error	[ucd=stat.error]
+#Column	Freq	(F9.4)	Spectral line central frequency	[ucd=em.freq]
+#Column	e_Freq	(F7.4)	Spectral line central frequency error	[ucd=stat.error]
+#Column	z	(F9.6)	Redshift	[ucd=src.redshift]
+#Column	e_z	(F9.6)	Redshift error	[ucd=stat.error;src.redshift]
+#Column	Ellmaj	(F4.1)	Ellipse major axis (1)	[ucd=phys.angSize;src]
+#Column	Ellmin	(F4.1)	Ellipse minor axis (1)	[ucd=phys.angSize;src]
+#Column	EllPA	(I3)	Ellipse position angle (1)	[ucd=pos.posAng]
+#Column	W50	(F6.2)	Velocity width of the HI line profile, measured at 50% level of every peak	[ucd=spect.line.width]
+#Column	e_W50	(F5.2)	Velocity width of the HI line profile, measured at 50% level error	[ucd=stat.error]
+#Column	W20	(F6.2)	Velocity width of the HI line profile, measured at 20% level of every peak	[ucd=spect.line.width]
+#Column	e_W20	(F5.2)	Velocity width of the HI line profile, measured at 20% level error	[ucd=stat.error]
+#Column	Fpeak	(F8.2)	HI line flux intensity at the peak of integrated spectrum	[ucd=phot.flux.density;em.radio.750-1500MHz]
+#Column	e_Fpeak	(F5.2)	HI line flux intensity at the peak error	[ucd=stat.error]
+#Column	Sbf	(F10.2)	Integrated HI line flux density	[ucd=phot.flux.density;spect.line]
+#Column	e_Sbf	(F7.2)	Integrated HI line flux density error	[ucd=stat.error]
+#Column	Ssum	(F10.2)	Integrated HI line flux density by summing all velocity channels containing signal	[ucd=phot.flux.density;spect.line]
+#Column	e_Ssum	(F7.2)	Integrated HI line flux density by summing all velocity channels containing signal error	[ucd=stat.error]
+#Column	rms	(F5.2)	rms noise	[ucd=stat.stdev;instr.det.noise]
+#Column	SNR	(F7.2)	Sinagl-to-noise ratio of the detection	[ucd=instr.saturation;arith.ratio]
+#Column	Dist	(F6.2)	Distance	[ucd=pos.distance]
+#Column	e_Dist	(F5.2)	Distance error	[ucd=stat.error]
+#Column	logMass	(F5.2)	HI mass	[ucd=phys.mass]
+#Column	e_logMass	(F5.2)	HI mass error	[ucd=stat.error;phys.mass]
+_r	recno	OID	FASHI	Name	RAJ2000	DEJ2000	ePos	cz	e_cz	b_cz	B_cz	vradio	e_vradio	Freq	e_Freq	z	e_z	Ellmaj	Ellmin	EllPA	W50	e_W50	W20	e_W20	Fpeak	e_Fpeak	Sbf	e_Sbf	Ssum	e_Ssum	rms	SNR	Dist	e_Dist	logMass	e_logMass
+arcmin	 	 	 	 	deg	deg	deg	km/s	km/s	km/s	km/s	km/s	km/s	MHz	MHz	 	 	arcmin	arcmin	deg	km/s	km/s	km/s	km/s	mJy	mJy	mJy.km/s	mJy.km/s	mJy.km/s	mJy.km/s	 	 	Mpc	Mpc	[Msun]	[Msun]
+------	--------	-	-----------	-------------------	--------	--------	-------	--------	-----	--------	--------	--------	-----	---------	-------	---------	---------	----	----	---	------	-----	------	-----	--------	-----	----------	-------	----------	-------	-----	-------	------	-----	-----	-----
+ 0.335	    3229	*	20230003651	J132845.37-020211.4	202.1890	-02.0365	 0.0008	 3691.65	 0.43	 3545.73	 3856.70	 3646.74	 0.43	1403.1276	 0.0020	 0.012310	 0.000001	 6.9	 6.3	 25	135.96	 0.85	157.72	 1.28	   68.00	 4.29	   7445.77	 183.76	   7438.97	 183.76	 4.29	  58.84	 52.16	 2.61	 9.67	 0.04
+

@@ -6,3 +6,5 @@
 - `2026-12-08` — ADS `full:` searches with many OR-ed aliases on scixplorer.org hang ("taking longer than expected"); `abs:` with the same OR list returns quickly. Do full-text one alias at a time.
 - `2026-12-08` — Data Lab TAP (desi_dr1.zpix) failed 4× with a JDBC pool timeout. The Legacy viewer layer `desi-spec-dr1/1/cat.json` worked instead, and per-target z sits in `viewer/desi-spectrum/dr1/targetid<ID>`. SPARCL `/sparc/find/` returned 404.
 - `2026-12-08` — ATNF HIPASS spectrum server (plotspectrum.cgi, linked from VizieR) didn't connect over http or https. CDS VizieR was also down, but the CfA mirror (vizier.cfa.harvard.edu) worked.
+- `2026-12-08` — CASDA datalink downloads (even public HIPASS cubes) return 401 without an OPAL login. TAP metadata queries work anonymously.
+- `2026-12-08` — guessed FASHI VizieR ID `J/other/SCPMA/67.219` → not found. The real ID is `J/other/SCPMA/67.19511` (table2).
