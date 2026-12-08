@@ -1,0 +1,74 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-08T20:43:40 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-08T20:43:40	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VIII/73/hicat&-c=202.19437-02.03804&-c.rm=15&-out.all	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+#INFO	-c=202.194370-02.038040,rm=15.	
+#Constraint -out.all
+
+#RESOURCE=yCat_8073
+#Name: VIII/73
+#Title: HI Parkes All Sky Survey Catalogue (HIPASS) (Meyer+, 2004)
+#INFO	ivoid=ivo://cds.vizier/viii/73	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/viii/73	    IVOID of underlying data collection
+#INFO	creator=Meyer	    First author or institution
+#INFO	cites=bibcode:2004MNRAS.350.1195M	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2004	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/VIII/73	    Dataset landing page
+#INFO	publication_date=2018-07-04	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	VIII_73_hicat:
+#Name: VIII/73/hicat
+#Title: HI line data for 4315 extragalactic sources
+#Column	_r	(F6.3)	Distance from center (13 28 46.6-02 02 17)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	HIPASS	(A9)	HIPASS source name (base on J2000 position)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(A10)	Right Ascension J2000	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(A9)	Declination J2000	[ucd=pos.eq.dec;meta.main]
+#Column	RV50max	(F7.1)	? Radial velocity at centre of profile clipped at 50% peak flux density (width maximised)	[ucd=phys.veloc]
+#Column	RV50min	(F7.1)	? Radial velocity at centre of profile clipped at 50% peak flux density (width minimised)	[ucd=phys.veloc]
+#Column	RV20max	(F7.1)	? Radial velocity at centre of profile clipped at 20% peak flux density (width maximised)	[ucd=phys.veloc]
+#Column	RV20min	(F7.1)	? Radial velocity at centre of profile clipped at 20% peak flux density (width minimised)	[ucd=phys.veloc]
+#Column	RVmom	(F7.1)	Flux-weighted mean velocity of profile clipped at RVlo and RVhi	[ucd=spect.dopplerVeloc;stat.mean]
+#Column	RVsp	(F7.1)	Radial velocity of profile peak	[ucd=spect.dopplerVeloc]
+#Column	RVGSR	(F7.1)	? RV50max expressed in Galactic Standard of Rest frame (1)	[ucd=phys.veloc;pos.galactocentric]
+#Column	RVLG	(F7.1)	? RV50max expressed in Local Group frame (2)	[ucd=spect.dopplerVeloc;pos.lg]
+#Column	RVCMB	(F7.1)	? RV50max expressed in Cosmic Microwave Background frame (3)	[ucd=spect.dopplerVeloc;pos.cmb]
+#Column	RV1	(F7.1)	Lower radial velocity bound on profile (manually specified)	[ucd=spect.dopplerVeloc]
+#Column	RV2	(F7.1)	Upper radial velocity bound on profile (manually specified)	[ucd=spect.dopplerVeloc]
+#Column	RVsp1	(F7.1)	? Lower radial velocity for spectral plots and RMS (manually specified)	[ucd=spect.dopplerVeloc]
+#Column	RVsp2	(F7.1)	? Upper radial velocity for spectral plots and RMS (manually specified)	[ucd=spect.dopplerVeloc]
+#Column	RVmask	(a42)	Masked radial velocity range for baseline fit (manually specified)	[ucd=phys.veloc]
+#Column	W50max	(F6.1)	? Width of line profile clipped at 50% peak flux density (width maximised)	[ucd=spect.line.width]
+#Column	W50min	(F6.1)	? Width of line profile clipped at 50% peak flux density (width minimised)	[ucd=spect.line.width]
+#Column	W20max	(F6.1)	? Width of line profile clipped at 20% peak flux density (width maximised)	[ucd=spect.line.width]
+#Column	W20min	(F6.1)	? Width of line profile clipped at 20% peak flux density (width minimised)	[ucd=spect.line.width]
+#Column	Speak	(F8.4)	Peak line profile flux density	[ucd=phot.flux.density;em.radio.750-1500MHz]
+#Column	Sint	(F6.1)	Integrated flux of line profile clipped at RV1 and RV2	[ucd=phot.flux.density;em.radio.750-1500MHz]
+#Column	RMS	(F7.4)	RMS of masked spectrum between RVsp1 and RVsp2	[ucd=stat.stdev;phys.veloc]
+#Column	RMSclip	(F7.4)	Clipped RMS of masked spectrum between RVsp1 and RVsp2	[ucd=stat.stdev;phys.veloc]
+#Column	RMScube	(F7.4)	RMS of unsmoothed cube (4)	[ucd=stat.stdev;phys.veloc]
+#Column	cube	(I4)	Cube number	[ucd=obs.field]
+#Column	Sigma	(I4)	Standard deviation of Gaussian used in baseline smoothing	[ucd=stat.stdev]
+#Column	Boxsize	(I4)	Sidelength of boxsize used for parameter measurement	[ucd=instr.fov]
+#Column	Qual	(I1)	[1/2] Quality Comment: 1=real, 2=have concerns	[ucd=meta.code.qual]
+#Column	nb	(I1)	[0/1] Narrowband follow-up status flag: 1=real	[ucd=meta.code]
+#Column	cf	(I1)	[0/1] Confused source flag: 1=confused	[ucd=meta.code]
+#Column	ext	(I1)	[0/1] Extended source flag: 1=extended	[ucd=meta.code]
+#Column	Spectrum	(a8)	get the spectrum (and from there a link to the FITS spectrum)	[ucd=meta.ref.url]
+#Column	SimbadName	(f)	Simbad column added by the CDS	[ucd=meta.id]
+_r	recno	HIPASS	RAJ2000	DEJ2000	RV50max	RV50min	RV20max	RV20min	RVmom	RVsp	RVGSR	RVLG	RVCMB	RV1	RV2	RVsp1	RVsp2	RVmask	W50max	W50min	W20max	W20min	Speak	Sint	RMS	RMSclip	RMScube	cube	Sigma	Boxsize	Qual	nb	cf	ext	Spectrum	SimbadName
+arcmin	 	 	"h:m:s"	"d:m:s"	km/s	km/s	km/s	km/s	km/s	km/s	km/s	km/s	km/s	km/s	km/s	km/s	km/s	 	km/s	km/s	km/s	km/s	Jy	Jy.km/s	Jy	Jy	Jy	 	km/s	arcmin	 	 	 	 	 	
+------	--------	---------	----------	---------	-------	-------	-------	-------	-------	-------	-------	-------	-------	-------	-------	-------	-------	------------------------------------------	------	------	------	------	--------	------	-------	-------	-------	----	----	----	-	-	-	-	--------	---------------
+ 3.387	    2754	J1328-02 	13 28 59.4	-02 01 08	 3689.6	 3689.6	 3693.2	 3693.2	 3691.3	 3651.7	 3627.7	 3566.6	 3997.1	 3600.1	 3812.6	 2197.6	 5188.7	3600.1,3812.6                             	 132.8	 132.8	 158.7	 158.7	  0.0543	   6.6	 0.0078	 0.0065	 0.0122	 365	 158	  28	1	0	0	0	Spectrum	HIPASSJ1328-02
+
