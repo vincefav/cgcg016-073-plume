@@ -38,6 +38,10 @@ not real colors.
 papers. Whether any finalist has a **dedicated** paper still needs an ADS check
 (full-text search on each designation and its aliases).
 
+## Chosen: C, CGCG 016-073
+
+Full dossier: [galaxies/cgcg016-073.md](galaxies/cgcg016-073.md). No paper is about it (ADS, 2026-12-08), and its "tidal arm" is a red, smooth plume that looks like a shredded satellite.
+
 ## Next steps
 
 - [ ] ADS check on the top 2–3: any paper with the galaxy in its title or abstract?

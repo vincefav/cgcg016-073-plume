@@ -3,3 +3,4 @@
 - `2026-12-08` — a NED TAP sync query over the whole sky with `NOT LIKE` filters → hit the 60 s timeout. Fixed by querying 15° RA slices and filtering names in Python (`tools/ned_pull.py`).
 - `2026-12-08` — fetching Legacy Survey cutouts with 8 threads → HTTP 429. 2 threads with backoff works.
 - `2026-12-08` — NED's modern object page loads reference counts via JS. The legacy `cgi-bin/nph-objsearch?of=pre_text` still has a Refs column (`tools/ned_refs.py`).
+- `2026-12-08` — ADS `full:` searches with many OR-ed aliases on scixplorer.org hang ("taking longer than expected"); `abs:` with the same OR list returns quickly. Do full-text one alias at a time.
