@@ -1,0 +1,7 @@
+mask,input_MJysr,recovered_MJysr,pixels_retained,pixels_total
+W1 only,0.0,0.0,237,309
+original W1 and W3,0.0,0.0,237,309
+W1 only,0.055,0.0531,237,309
+original W1 and W3,0.055,0.0166,4,309
+W1 only,0.09,0.0868,237,309
+original W1 and W3,0.09,,0,309
