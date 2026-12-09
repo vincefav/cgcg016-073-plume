@@ -14,3 +14,4 @@
 - `2026-12-09` [win] — HSC DAS cutouts via JS blob downloads: Chrome let only the first through (multiple-download block). Navigating the tab straight to each cutout URL works.
 - `2026-12-09` [win] — Chrome showed a "Privacy error" on legacysurvey.org/viewer/desi-spectrum; curl fetched the same page fine. (again 2026-12-09: later curl to legacysurvey.org failed with exit 60, a TLS cert error; faun.rc.fas.harvard.edu WSSA host also failed TLS. Used IRSA AllWISE atlas instead.)
 - `2026-12-09` — IRSA AllWISE atlas `-w3-unc-3.fits` / `-w3-cov-3.fits` cutouts 404; those products are `.fits.gz`. Only `-int-3.fits` takes the plain name.
+- `2026-12-09` — right after `gh repo rename` + `gh repo edit --visibility public`, git push got 403 "Your repository is disabled" while the API showed disabled=false. A fetch seconds later worked; transient.
