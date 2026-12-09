@@ -8,3 +8,5 @@
 - `2026-12-08` — ATNF HIPASS spectrum server (plotspectrum.cgi, linked from VizieR) didn't connect over http or https. CDS VizieR was also down, but the CfA mirror (vizier.cfa.harvard.edu) worked.
 - `2026-12-08` — CASDA datalink downloads (even public HIPASS cubes) return 401 without an OPAL login. TAP metadata queries work anonymously.
 - `2026-12-08` — guessed FASHI VizieR ID `J/other/SCPMA/67.219` → not found. The real ID is `J/other/SCPMA/67.19511` (table2).
+- `2026-12-09` — ADS full text (scixplorer `full:`) misses galaxy names that only appear in tables: SSLS's own NGC 3131 returns 0. Run a positive control before trusting a zero.
+- `2026-12-09` — `plume_robust.py` local-sky mode returns NaN for the arms: the ±25″ strips land on the disk. Fine for the plume; arms need a farther offset.
