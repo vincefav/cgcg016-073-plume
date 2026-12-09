@@ -40,7 +40,9 @@ papers. Whether any finalist has a **dedicated** paper still needs an ADS check
 
 ## Chosen: C, CGCG 016-073
 
-Full dossier: [galaxies/cgcg016-073.md](galaxies/cgcg016-073.md). No paper is about it (ADS, 2026-12-08), and its "tidal arm" is a red, smooth plume that looks like a shredded satellite.
+See the [full dossier](galaxies/cgcg016-073.md). Our ADS search found no dedicated paper.
+The smooth northeastern plume is a candidate tidal stream. It is redder than the sampled
+outer arms in both Legacy Surveys releases, and its distance remains unknown.
 
 ## Next steps
 

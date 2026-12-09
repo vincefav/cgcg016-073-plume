@@ -60,7 +60,7 @@ def main():
         eg, er = np.std(sg), np.std(sr)
         gr = -2.5 * np.log10(fg / fr)
         egr = 1.0857 * np.hypot(eg / fg, er / fr)
-        mu = 22.5 - 2.5 * np.log10(fr / 0.524**2)
+        mu = 22.5 - 2.5 * np.log10(fr / 0.262**2)  # viewer keeps per-native-pixel (0.262") units
         print(f"{name:12s} g-r = {gr:5.2f} +/- {egr:4.2f}   S/N g={fg/eg:4.1f} r={fr/er:4.1f}   mu_r = {mu:4.1f}")
 
 

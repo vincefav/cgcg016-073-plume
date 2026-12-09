@@ -26,6 +26,7 @@ from plume_aperture import ARM_N, ARM_S, PLUME
 ROOT = Path(__file__).resolve().parent.parent
 D = ROOT / "images" / "cgcg016-073"
 PS = 0.524
+NATIVE_PS = 0.262  # Legacy viewer cutouts keep nanomaggies per native 0.262" pixel when resampled
 C = (202.19437, -2.038042)
 
 
@@ -99,7 +100,7 @@ def main():
         f, e = measure(bands, w, pts, R, sky, clip, rng, near)
         gr, egr = color(f[0], f[1], e[0], e[1])
         rz, erz = color(f[1], f[2], e[1], e[2])
-        mu = 22.5 - 2.5 * np.log10(f[1] / PS**2) if f[1] > 0 else float("nan")
+        mu = 22.5 - 2.5 * np.log10(f[1] / NATIVE_PS**2) if f[1] > 0 else float("nan")
         line = 0.20 * gr + 0.20
         rows.append(dict(region=name, R_px=R, sky=sky, clip=clip, g_r=round(gr, 3), e_g_r=round(egr, 3),
                          r_z=round(rz, 3), e_r_z=round(erz, 3), mu_r=round(mu, 2),

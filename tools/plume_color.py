@@ -44,7 +44,7 @@ def main():
             fr.append(np.median(r[y - 4:y + 5, x - 4:x + 5]))
         fg, fr = np.mean(fg), np.mean(fr)
         gr = -2.5 * np.log10(fg / fr) if fg > 0 and fr > 0 else float("nan")
-        mu_r = 22.5 - 2.5 * np.log10(fr / 0.524**2) if fr > 0 else float("nan")
+        mu_r = 22.5 - 2.5 * np.log10(fr / 0.262**2) if fr > 0 else float("nan")  # per-native-pixel units
         rows.append((name, gr, mu_r))
         print(f"{name:15s} g-r = {gr:5.2f}   mu_r = {mu_r:5.1f} mag/arcsec^2")
 

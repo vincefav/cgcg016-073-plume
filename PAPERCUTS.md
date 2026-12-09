@@ -10,3 +10,6 @@
 - `2026-12-08` — guessed FASHI VizieR ID `J/other/SCPMA/67.219` → not found. The real ID is `J/other/SCPMA/67.19511` (table2).
 - `2026-12-09` — ADS full text (scixplorer `full:`) misses galaxy names that only appear in tables: SSLS's own NGC 3131 returns 0. Run a positive control before trusting a zero.
 - `2026-12-09` — `plume_robust.py` local-sky mode returns NaN for the arms: the ±25″ strips land on the disk. Fine for the plume; arms need a farther offset.
+- `2026-12-09` [win] — Legacy viewer `fits-cutout` at pixscale 0.524 keeps nanomaggies per *native* 0.262″ pixel, so every μ_r we computed was 1.5 mag too faint until the HSC cross-check caught it. (Divide by 0.262², or measure at native scale.)
+- `2026-12-09` [win] — HSC DAS cutouts via JS blob downloads: Chrome let only the first through (multiple-download block). Navigating the tab straight to each cutout URL works.
+- `2026-12-09` [win] — Chrome showed a "Privacy error" on legacysurvey.org/viewer/desi-spectrum; curl fetched the same page fine.
